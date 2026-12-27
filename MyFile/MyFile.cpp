@@ -28,7 +28,7 @@ namespace Xiaoxuan4096 {
 	}
 
 	void MyFile::append(std::string content) {
-		fileProcess.open(filePath, std::ios::app);
+		fileProcess.open(filePath, std::ios::app | std::ios::binary);
 		if (!fileProcess.is_open()) {
 			fileProcess.close();
 			fileProcess.clear();
@@ -36,6 +36,8 @@ namespace Xiaoxuan4096 {
 		}
 
 		for (char x : content) {
+			if (x == '\n')
+				fileProcess << '\r';
 			fileProcess << x;
 			if (!fileProcess.good()) {
 				fileProcess.close();
@@ -49,7 +51,7 @@ namespace Xiaoxuan4096 {
 		return;
 	}
 	void MyFile::rewrite(std::string content) {
-		fileProcess.open(filePath, std::ios::out);
+		fileProcess.open(filePath, std::ios::out | std::ios::binary);
 		if (!fileProcess.is_open()) {
 			fileProcess.close();
 			fileProcess.clear();
@@ -57,6 +59,8 @@ namespace Xiaoxuan4096 {
 		}
 
 		for (char x : content) {
+			if (x == '\n')
+				fileProcess << '\r';
 			fileProcess << x;
 			if (!fileProcess.good()) {
 				fileProcess.close();
@@ -81,7 +85,7 @@ namespace Xiaoxuan4096 {
 		if (newestContent)
 			return content;
 
-		fileProcess.open(filePath, std::ios::in);
+		fileProcess.open(filePath, std::ios::in | std::ios::binary);
 		if (!fileProcess.is_open()) {
 			fileProcess.close();
 			fileProcess.clear();

@@ -15,13 +15,37 @@
     {
         "Entry"
         {
+        "MsmKey" = "8:_02091321431244B9858157703AE617A0"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_129934B0F8774CA796E38A1A4652CA91"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
+        "MsmKey" = "8:_13BD8F809B8F4844B6B9DE6D037F44C7"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_1A12CCE935244D45AA6C50C42A40B413"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_1B8A5B3C00124FFAA5A4EE407C778740"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_2344C18A5BF3457AAD7C633E728DB414"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -45,7 +69,13 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_3FF75239E02F4627939CDA2FE4B0BE3D"
+        "MsmKey" = "8:_3BA5529AB057476DADB35460620B8B44"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_41143065507447DC9E8A99D46E55B38F"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -57,13 +87,25 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_667118F4DEA94A75B5AF6B0B3EB8832D"
+        "MsmKey" = "8:_60DAB9F2522F4AC9B248F887024F3F9E"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_9377044CB1444C39AF864EBD30811D54"
+        "MsmKey" = "8:_7376618D39C5469596BD0B6BEFE21FCD"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_870376EC5BD748FDAF927ADB0A644A70"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_9483953230554D6091A80BE0ADCAF37C"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -81,19 +123,13 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_A5C2575053D2448D8563CE93DD7F1631"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_AF7122F275C5450998B1263AFB9140B5"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_B3FB68FB22C3400889B3B2B35EE0FCBF"
+        "MsmKey" = "8:_B4E20E956775417FA69466E640E4DF87"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -106,6 +142,12 @@
         "Entry"
         {
         "MsmKey" = "8:_D1274D80FC984106855F2686CF11F531"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_DF25184BACAA4189B383D9F3CA2A5DB5"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -226,6 +268,26 @@
         }
         "File"
         {
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_02091321431244B9858157703AE617A0"
+            {
+            "SourcePath" = "8:..\\Layouts\\zh-tw\\Light.layout"
+            "TargetName" = "8:Light.layout"
+            "Tag" = "8:"
+            "Folder" = "8:_7E20342D2DAA4C4A82590FC7BADF7981"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_129934B0F8774CA796E38A1A4652CA91"
             {
             "SourcePath" = "8:..\\Layouts\\zh-cn\\ThemeHints.dat"
@@ -246,12 +308,72 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_13BD8F809B8F4844B6B9DE6D037F44C7"
+            {
+            "SourcePath" = "8:..\\Layouts\\en-us\\Light.layout"
+            "TargetName" = "8:Light.layout"
+            "Tag" = "8:"
+            "Folder" = "8:_F54644D1343343048B51E7F893E69A71"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1A12CCE935244D45AA6C50C42A40B413"
+            {
+            "SourcePath" = "8:..\\Layouts\\zh-tw\\ThemeHints.dat"
+            "TargetName" = "8:ThemeHints.dat"
+            "Tag" = "8:"
+            "Folder" = "8:_7E20342D2DAA4C4A82590FC7BADF7981"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1B8A5B3C00124FFAA5A4EE407C778740"
             {
             "SourcePath" = "8:..\\Levels\\3\\Maze.txt"
             "TargetName" = "8:Maze.txt"
             "Tag" = "8:"
             "Folder" = "8:_6C42B1FA715D447AA9C5FF739BEE62F6"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_2344C18A5BF3457AAD7C633E728DB414"
+            {
+            "SourcePath" = "8:..\\Layouts\\zh-tw\\Dark.layout"
+            "TargetName" = "8:Dark.layout"
+            "Tag" = "8:"
+            "Folder" = "8:_7E20342D2DAA4C4A82590FC7BADF7981"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -326,12 +448,32 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_3FF75239E02F4627939CDA2FE4B0BE3D"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_3BA5529AB057476DADB35460620B8B44"
             {
-            "SourcePath" = "8:..\\Translations\\LanguageHints.dat"
-            "TargetName" = "8:LanguageHints.dat"
+            "SourcePath" = "8:..\\Layouts\\zh-cn\\Light.layout"
+            "TargetName" = "8:Light.layout"
             "Tag" = "8:"
-            "Folder" = "8:_3762AC512F1E4F43AD7C5D7582A9A9AF"
+            "Folder" = "8:_7FDD9E5E7DF940869D3189B004ECF654"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_41143065507447DC9E8A99D46E55B38F"
+            {
+            "SourcePath" = "8:..\\Layouts\\zh-tw\\ThemeLists.dat"
+            "TargetName" = "8:ThemeLists.dat"
+            "Tag" = "8:"
+            "Folder" = "8:_7E20342D2DAA4C4A82590FC7BADF7981"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -366,12 +508,12 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_667118F4DEA94A75B5AF6B0B3EB8832D"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_60DAB9F2522F4AC9B248F887024F3F9E"
             {
-            "SourcePath" = "8:..\\Translations\\en-us.lang"
-            "TargetName" = "8:en-us.lang"
+            "SourcePath" = "8:..\\Configs\\CurrentTheme.dat"
+            "TargetName" = "8:CurrentTheme.dat"
             "Tag" = "8:"
-            "Folder" = "8:_3762AC512F1E4F43AD7C5D7582A9A9AF"
+            "Folder" = "8:_8BB9A93E4B6849AC8E5B2684FE0148B7"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -386,12 +528,52 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_9377044CB1444C39AF864EBD30811D54"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_7376618D39C5469596BD0B6BEFE21FCD"
             {
-            "SourcePath" = "8:..\\Translations\\zh-tw.lang"
-            "TargetName" = "8:zh-tw.lang"
+            "SourcePath" = "8:..\\Layouts\\en-us\\Dark.layout"
+            "TargetName" = "8:Dark.layout"
             "Tag" = "8:"
-            "Folder" = "8:_3762AC512F1E4F43AD7C5D7582A9A9AF"
+            "Folder" = "8:_F54644D1343343048B51E7F893E69A71"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_870376EC5BD748FDAF927ADB0A644A70"
+            {
+            "SourcePath" = "8:..\\Layouts\\en-us\\DefaultTheme.dat"
+            "TargetName" = "8:DefaultTheme.dat"
+            "Tag" = "8:"
+            "Folder" = "8:_F54644D1343343048B51E7F893E69A71"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_9483953230554D6091A80BE0ADCAF37C"
+            {
+            "SourcePath" = "8:..\\Layouts\\en-us\\ThemeHints.dat"
+            "TargetName" = "8:ThemeHints.dat"
+            "Tag" = "8:"
+            "Folder" = "8:_F54644D1343343048B51E7F893E69A71"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -446,26 +628,6 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A5C2575053D2448D8563CE93DD7F1631"
-            {
-            "SourcePath" = "8:..\\Translations\\zh-cn.lang"
-            "TargetName" = "8:zh-cn.lang"
-            "Tag" = "8:"
-            "Folder" = "8:_3762AC512F1E4F43AD7C5D7582A9A9AF"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_AF7122F275C5450998B1263AFB9140B5"
             {
             "SourcePath" = "8:..\\Layouts\\SupportLanguageList.dat"
@@ -486,12 +648,12 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_B3FB68FB22C3400889B3B2B35EE0FCBF"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_B4E20E956775417FA69466E640E4DF87"
             {
-            "SourcePath" = "8:..\\Translations\\SupportLanguageList.dat"
-            "TargetName" = "8:SupportLanguageList.dat"
+            "SourcePath" = "8:..\\Layouts\\en-us\\ThemeLists.dat"
+            "TargetName" = "8:ThemeLists.dat"
             "Tag" = "8:"
-            "Folder" = "8:_3762AC512F1E4F43AD7C5D7582A9A9AF"
+            "Folder" = "8:_F54644D1343343048B51E7F893E69A71"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -532,6 +694,26 @@
             "TargetName" = "8:CurrentLanguage.dat"
             "Tag" = "8:"
             "Folder" = "8:_8BB9A93E4B6849AC8E5B2684FE0148B7"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_DF25184BACAA4189B383D9F3CA2A5DB5"
+            {
+            "SourcePath" = "8:..\\Layouts\\zh-tw\\DefaultTheme.dat"
+            "TargetName" = "8:DefaultTheme.dat"
+            "Tag" = "8:"
+            "Folder" = "8:_7E20342D2DAA4C4A82590FC7BADF7981"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -664,17 +846,6 @@
             "Property" = "8:TARGETDIR"
                 "Folders"
                 {
-                    "{9EF0B969-E518-4E46-987F-47570745A589}:_3762AC512F1E4F43AD7C5D7582A9A9AF"
-                    {
-                    "Name" = "8:Translations"
-                    "AlwaysCreate" = "11:FALSE"
-                    "Condition" = "8:"
-                    "Transitive" = "11:FALSE"
-                    "Property" = "8:_BBD8891486D04A9E885E973897A54312"
-                        "Folders"
-                        {
-                        }
-                    }
                     "{9EF0B969-E518-4E46-987F-47570745A589}:_62D250B993D84D3490EDCC6AD3959278"
                     {
                     "Name" = "8:Levels"
@@ -728,6 +899,17 @@
                     "Property" = "8:_9A5F4A7CBC2C409BAF17ECCFCABE29FD"
                         "Folders"
                         {
+                            "{9EF0B969-E518-4E46-987F-47570745A589}:_7E20342D2DAA4C4A82590FC7BADF7981"
+                            {
+                            "Name" = "8:zh-tw"
+                            "AlwaysCreate" = "11:FALSE"
+                            "Condition" = "8:"
+                            "Transitive" = "11:FALSE"
+                            "Property" = "8:_2B05F554A1E441EAB706E39B2A0B0A40"
+                                "Folders"
+                                {
+                                }
+                            }
                             "{9EF0B969-E518-4E46-987F-47570745A589}:_7FDD9E5E7DF940869D3189B004ECF654"
                             {
                             "Name" = "8:zh-cn"
@@ -735,6 +917,17 @@
                             "Condition" = "8:"
                             "Transitive" = "11:FALSE"
                             "Property" = "8:_BE5EAAC75DB341E28F6C234ED450260F"
+                                "Folders"
+                                {
+                                }
+                            }
+                            "{9EF0B969-E518-4E46-987F-47570745A589}:_F54644D1343343048B51E7F893E69A71"
+                            {
+                            "Name" = "8:en-us"
+                            "AlwaysCreate" = "11:FALSE"
+                            "Condition" = "8:"
+                            "Transitive" = "11:FALSE"
+                            "Property" = "8:_CDC2A08865884CECBACD313B13CF12B9"
                                 "Folders"
                                 {
                                 }
@@ -781,15 +974,15 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:ConsoleMaze"
-        "ProductCode" = "8:{678AD77F-266D-4BA2-83E4-A5FE76220484}"
-        "PackageCode" = "8:{EC4B09A8-5F9D-47B6-9460-D4FA39F393CB}"
+        "ProductCode" = "8:{F0CA92E3-2957-4404-80F3-7BC800201500}"
+        "PackageCode" = "8:{FA2438AB-DBD3-4EBB-AE46-AA57423BC320}"
         "UpgradeCode" = "8:{29F0E125-63AC-4DA6-9AF6-2313C950562A}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.2.0"
+        "ProductVersion" = "8:1.2.5"
         "Manufacturer" = "8:Xiaoxuan4096"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
