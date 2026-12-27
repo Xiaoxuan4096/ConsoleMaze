@@ -59,11 +59,11 @@ namespace Xiaoxuan4096 {
 			std::error_code ec;
 			std::filesystem::create_directory("../Levels/" + levelString, ec);
 
-			//static std::mt19937 gen(std::random_device{}());
-			//std::uniform_int_distribution<size_t> dist(10, 30);
+			static std::mt19937 gen(std::random_device{}());
+			std::uniform_int_distribution<size_t> dist(10, 30);
 
-			//fileRW.rewrite(generateStringFromMyMatrix2D(generateRandomMaze(dist(gen), dist(gen))));
-			fileRW.rewrite("");
+			fileRW.rewrite(generateStringFromMyMatrix2D(generateRandomMaze(dist(gen), dist(gen))));
+			//fileRW.rewrite("");
 			fileRW.unlinkFile();
 
 			buffer.clear();

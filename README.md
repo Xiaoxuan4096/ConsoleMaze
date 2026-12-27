@@ -4,8 +4,8 @@
 ---
 <a id="zh-cn"></a>
 ## 简体中文版
-最新正式发行版：v1.2.3(Build 1.2.9739.25157)。  
-最新预发行版：v1.2.0-PreRelease(Build 1.2.9716.12034)。
+最新正式发行版：v1.2.4 (Build 1.2.9857.4650)。  
+最新预发行版：v1.2.5-Snapshot-1 (Build 1.2.9857.21706)。
 
 这是一个简单的控制台走迷宫程序。  
 您需要通过 `W`、`A`、`S`、`D` 四个键控制小球 `O` 的移动，让小球 `O` 走到出口 `E` 处来完成关卡。  
@@ -18,8 +18,8 @@
 ---
 <a id="zh-tw"></a>
 ## 繁體中文版
-最新正式發行版：v1.2.3(Build 1.2.9739.25157)。  
-最新預發行版：v1.2.0-PreRelease(Build 1.2.9716.12034)。
+最新正式發行版：v1.2.4 (Build 1.2.9857.4650)。  
+最新預發行版：v1.2.5-Snapshot-1 (Build 1.2.9857.21706)。
 
 這是一個簡單的主控台走迷宮程式。  
 您需要透過 `W`、`A`、`S`、`D` 四個鍵控制小球 `O` 的移動，讓小球 `O` 走到出口 `E` 處來完成關卡。  
@@ -32,8 +32,8 @@
 ---
 <a id="en-us"></a>
 ## English Version
-Current release version: v1.2.3(Build 1.2.9739.25157).  
-Current pre-release version: v1.2.0-PreRelease(Build 1.2.9716.12034).
+Current release version: v1.2.4 (Build 1.2.9857.4650).  
+Current pre-release version: v1.2.5-Snapshot-1 (Build 1.2.9857.21706).
 
 This is a simple console maze game.  
 Use the `W`, `A`, `S`, `D` keys to control the ball `O` and guide it to the exit `E` to complete each level.  
