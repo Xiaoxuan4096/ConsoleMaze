@@ -1,111 +1,111 @@
-# �@�� "���w����"(zh-tw) �� "��ɫ"(Dark) �Ѿ֙n����
-# �� Xiaoxuan4096 ������
+# 這是 "繁體中文"(zh-tw) 的 "深色"(Dark) 佈局檔案。
+# 由 Xiaoxuan4096 編寫。
 
-# ���n����ѭ MIT License ɢ�ѡ�
-# Ԕ���YӍՈ��� LICENSE.txt��
+# 本檔案遵循 MIT License 散佈。
+# 詳細資訊請參閱 LICENSE.txt。
 
-# ���n��֧Ԯ�]�⹦�ܡ�
-# �����Ҫ�����]�⣬Ո�� '#' ��̖���뵽���ס�
+# 本檔案支援註解功能。
+# 如果需要加入註解，請將 '#' 符號加入到行首。
 
-# ÿһ�д���һ�������ėlĿ��
-# �lĿ��ѭ���¸�ʽ��Key = {StartRow}, {StartCol}, {Depth}, "Value"
-# Key �c��ʽ�����P���н����������h�޸ġ�
-# {StartRow} ��һ����͞� size_t �Ĕ���ָ����ʼ�С�
-# {StartCol} ��һ����͞� size_t �Ĕ���ָ����ʼ�С�
-# {Depth} ��һ����͞� int �Ĕ���ָ����Ԫ������ȡ�
-# "Value" ��ʾԪ���@ʾ�ă��ݣ����Ѓ�߅���p��̖�K������������ֵ�С�
-# �����Ҫ�� Value �в����p��̖��Ոʹ����Ó��Ԫ \"��
-# ͬ����Value ��֧Ԯ��Ҋ����Ó��Ԫ��Ҳ֧Ԯʹ�� \033 �� \x1b �M�� ANSI ��Ó��
+# 每一行代表一個獨立的條目。
+# 條目遵循如下格式：Key = {StartRow}, {StartCol}, {Depth}, "Value"
+# Key 與程式內相關呼叫綁定，不建議修改。
+# {StartRow} 是一個類型為 size_t 的數，指定起始行。
+# {StartCol} 是一個類型為 size_t 的數，指定起始列。
+# {Depth} 是一個類型為 int 的數，指定本元件的深度。
+# "Value" 表示元件顯示的內容，其中兩邊的雙引號並不會被包含在值中。
+# 如果需要在 Value 中插入雙引號，請使用跳脫字元 \"。
+# 同理，Value 中支援常見的跳脫字元，也支援使用 \033 和 \x1b 進行 ANSI 跳脫。
 
-# Value ֧Ԯһ�N DSL��͸�^ \sd ���Fݔ���^���Е�ͣ��
-# d ��һ���� [0,9] �^�g�������������Q����ʽݔ���r��ͣ���딵��
-# ����\s3 ��ʾ��ԓ̎��ͣ 3s��
+# Value 支援一種 DSL：透過 \sd 實現輸出過程中暫停。
+# d 是一個在 [0,9] 區間範圍的整數，決定程式輸出時暫停的秒數。
+# 例：\s3 表示在該處暫停 3s。
 
-# Value �г��F�� "{}" ��ݔ���ĕr�򣬳�ʽ��������Q�錍�H��׃��ֵ��
-# ���w���F͸�^ std::vformat ��ɣ����dȤՈ���в�醡�
+# Value 中出現的 "{}" 在輸出的時候，程式會將其替換為實際的變數值。
+# 具體實現透過 std::vformat 完成，有興趣請自行查閱。
 
-# �����ǘ��}�����P�Ѿ֡�
+# 以下是標題欄相關佈局。
 
-# ���� Title ��λ�е� \033[2J\033[H �������������������}��
-# Title �lĿ������}�����@ʾ�ڽ^�������������Ϸ���
-Title = 0, 0, 0, "\x1b[40m\x1b[37m\033[2J\033[HConsoleMaze�����εĿ����_���Ԍm��ʽ��\n-------------------------------------"
+# 下面 Title 欄位中的 \033[2J\033[H 是利用清屏來更新主題。
+# Title 條目作為標題，會顯示在絕大多數界面的最上方。
+Title = 0, 0, 0, "\x1b[40m\x1b[37m\033[2J\033[HConsoleMaze：簡單的控制臺走迷宮程式。\n-------------------------------------"
 
-# ���}�����P�ѾֽY����
+# 標題欄相關佈局結束。
 
-# ���������x�ε����P�Ѿ֡�
+# 以下是主選單的相關佈局。
 
-# MainMenu �lĿ���[�����x�εă��ݡ�
-# RetryIntForMainMenu �lĿ�����F�����x�Σ���ʹ����ݔ�벻���ϗl���ĕr����F�����wՈ����ԭ�ġ�
-MainMenu = 2, 0, 0, "ݔ�� 1 �_ʼ�[��\nݔ�� 2 ��݋�P����\nݔ�� 3 ׃���Z�Ժ����}��\nݔ�� 4 �˳��[��\n>>> "
-RetryIntForMainMenu = 6, 0, 1, "\x1b[91m�e�`��Ոݔ��� {} �� {} �ȵ�һ��������\x1b[37m\s3"
+# MainMenu 條目是遊戲主選單的內容。
+# RetryIntForMainMenu 條目會出現在主選單，在使用者輸入不符合條件的時候出現，具體請參考原文。
+MainMenu = 2, 0, 0, "輸入 1 開始遊戲。\n輸入 2 編輯關卡。\n輸入 3 變更語言和主題。\n輸入 4 退出遊戲。\n>>> "
+RetryIntForMainMenu = 6, 0, 1, "\x1b[91m錯誤：請輸入從 {} 到 {} 內的一個整數。\x1b[37m\s3"
 
-# ���x�����P�ѾֽY����
+# 主選單相關佈局結束。
 
-# �����ǡ��_ʼ�[�����P�Ѿ֡�
+# 以下是「開始遊戲」相關佈局。
 
-# SelectLevel �lĿ���F���_ʼ�[��֮ǰ��ؓ؟�x�P߉݋��ʹ���߽���չʾ��
-# RetryMenuForSelectLevel �lĿ�����F���x�P�x�Σ���ʹ����ݔ�벻���ϗl���ĕr����F�����wՈ����ԭ�ġ�
-SelectLevel = 2, 0, 0, "Ŀǰ̎춵� {} �P������ Enter ���_ʼĿǰ�P��������ݔ��� {} �� {} �Ĕ��ց��x���P����\nݔ�� exit �Է������x�Ρ�\n>>> "
-RetryMenuForSelectLevel = 4, 0, 1, "\x1b[91m�e�`��Ոݔ��� {} �� {} �ȵ�һ������������ Enter������ݔ�� exit��\x1b[37m\s3"
+# SelectLevel 條目出現在開始遊戲之前，負責選關邏輯的使用者界面展示。
+# RetryMenuForSelectLevel 條目會出現在選關選單，在使用者輸入不符合條件的時候出現，具體請參考原文。
+SelectLevel = 2, 0, 0, "目前處於第 {} 關。按下 Enter 以開始目前關卡，或者輸入從 {} 到 {} 的數字來選擇關卡。\n輸入 exit 以返回主選單。\n>>> "
+RetryMenuForSelectLevel = 4, 0, 1, "\x1b[91m錯誤：請輸入從 {} 到 {} 內的一個整數，按下 Enter，或者輸入 exit。\x1b[37m\s3"
 
-# CurrentLevel �lĿ���[���^���еĘ��}��
-# WinWithoutRecord �lĿ������ҳɹ�ͨ�P�����Kδ���Ƽo䛵ĕr����F��
-# WinWithRecord �lĿ������ҳɹ�ͨ�P���K�Ҵ��Ƽo䛵ĕr����F��
-CurrentLevel = 0, 0, 0, "Ŀǰ̎춵� {} �P������ q �����˳�Ŀǰ�P����\n------------------------------------------"
-WinWithoutRecord = 2, 0, 0, "��ϲ��ɵ� {} �P��\n�Õr {} �� {} ���롣\s3"
-WinWithRecord = 2, 0, 0, "��ϲ��ɵ� {} �P��\n�Õr {} �� {} ���롣\n\x1b[96m�¼o䛣�\x1b[37m\s3"
+# CurrentLevel 條目是遊戲過程中的標題。
+# WinWithoutRecord 條目會在玩家成功通關，但並未打破紀錄的時候出現。
+# WinWithRecord 條目會在玩家成功通關，並且打破紀錄的時候出現。
+CurrentLevel = 0, 0, 0, "目前處於第 {} 關。按下 q 可以退出目前關卡。\n------------------------------------------"
+WinWithoutRecord = 2, 0, 0, "恭喜完成第 {} 關！\n用時 {} 秒 {} 毫秒。\s3"
+WinWithRecord = 2, 0, 0, "恭喜完成第 {} 關！\n用時 {} 秒 {} 毫秒。\n\x1b[96m新紀錄！\x1b[37m\s3"
 
-# ���_ʼ�[�����P�ѾֽY����
+# 「開始遊戲」相關佈局結束。
 
-# �����ǡ���݋�P�������P�Ѿ֡�
+# 以下是「編輯關卡」相關佈局。
 
-# EditMenu �lĿ���x���P������݋�Ľ��档
-# RetryMenuForEditMenu �lĿ�����F���x���x�Σ���ʹ����ݔ�벻���ϗl���ĕr����F�����wՈ����ԭ�ġ�
-EditMenu = 2, 0, 0, "Ŀǰ�����P���� {} �P��ݔ��� {} �� {} �Ĕ��ց��x��݋���P����\nݔ�� exit �Է������x�Ρ�\n>>> "
-RetryMenuForEditMenu = 4, 0, 1, "\x1b[91m�e�`��Ոݔ��� {} �� {} �ȵ�һ������������ݔ�� exit��\x1b[37m\s3"
+# EditMenu 條目是選擇關卡來編輯的界面。
+# RetryMenuForEditMenu 條目會出現在選擇選單，在使用者輸入不符合條件的時候出現，具體請參考原文。
+EditMenu = 2, 0, 0, "目前可用關卡共 {} 關。輸入從 {} 到 {} 的數字來選擇編輯的關卡。\n輸入 exit 以返回主選單。\n>>> "
+RetryMenuForEditMenu = 4, 0, 1, "\x1b[91m錯誤：請輸入從 {} 到 {} 內的一個整數，或者輸入 exit。\x1b[37m\s3"
 
-# CreateHint �lĿ�ǽ������P��֮ǰ�@ʾ�Ľ��档
-# RetryCreateHint �lĿ�����F�ڽ������P���x�Σ���ʹ����ݔ�벻���ϗl���ĕr����F�����wՈ����ԭ�ġ�
-# CreateAcception �lĿ���ڳɹ��������P������F��
-# CreateRejection �lĿ����֪ʹ���ߟo���������P�������wՈ����ԭ�ġ�
-# EditHintForCreate �lĿ����֪ʹ��������M���P����݋�����wՈ����ԭ�ġ�
-CreateHint = 2, 0, 0, "Ŀǰ�x����P���ǵ� {} �P��ԓ�P��Ŀǰ�K�����ڡ�\n���� Enter �I����ݔ�� create �Խ����K��݋�P����\nݔ�� exit �Է������x�Ρ�\n>>> "
-RetryCreateHint = 6, 0, 0, "\x1b[91m�e�`��Ոݔ�� create������ Enter������ݔ�� exit��\x1b[37m\s3"
-CreateAcception = 2, 0, 0, "�ѽ����� {} �P��"
-CreateRejection = 6, 0, 0, "\x1b[91m�e�`����ֻ�ܽ�������P������� 1 ���P����\x1b[37m\s3"
-EditHintForCreate = 3, 0, 0, "Ŀǰ�x����P���ǵ� {} �P��\n��ʽ�����_��һ�����־�݋��ҕ����\x1b[93m�^�m����ǰ��Ո�P�]���־�݋��ҕ����\x1b[37m\n���ҽ��h��ʹ�õȌ����w�M�о�݋��\s3"
+# CreateHint 條目是建立新關卡之前顯示的界面。
+# RetryCreateHint 條目會出現在建立新關卡選單，在使用者輸入不符合條件的時候出現，具體請參考原文。
+# CreateAcception 條目會在成功建立新關卡後出現。
+# CreateRejection 條目會告知使用者無法建立新關卡，具體請參考原文。
+# EditHintForCreate 條目會告知使用者如何進行關卡編輯，具體請參考原文。
+CreateHint = 2, 0, 0, "目前選擇的關卡是第 {} 關，該關卡目前並不存在。\n按下 Enter 鍵或者輸入 create 以建立並編輯關卡。\n輸入 exit 以返回主選單。\n>>> "
+RetryCreateHint = 6, 0, 0, "\x1b[91m錯誤：請輸入 create，按下 Enter，或者輸入 exit。\x1b[37m\s3"
+CreateAcception = 2, 0, 0, "已建立第 {} 關。"
+CreateRejection = 6, 0, 0, "\x1b[91m錯誤：您只能建立最大關卡後面的 1 個關卡。\x1b[37m\s3"
+EditHintForCreate = 3, 0, 0, "目前選擇的關卡是第 {} 關。\n程式即將開啟一個文字編輯器視窗。\x1b[93m繼續操作前，請關閉文字編輯器視窗。\x1b[37m\n強烈建議您使用等寬字體進行編輯。\s3"
 
-# EditOrDeleteHint �lĿ�Ǿ�݋�����P��֮ǰ�@ʾ�Ľ��档
-# RetryEditOrDeleteHint �lĿ�����F�ھ�݋�����P���x�Σ���ʹ����ݔ�벻���ϗl���ĕr����F�����wՈ����ԭ�ġ�
-EditOrDeleteHint = 2, 0, 0, "Ŀǰ�x����P���ǵ� {} �P��\n���� Enter �I����ݔ�� edit �Ծ�݋�P����\n\x1b[91mݔ�� delete �Ԅh���P����ע�⣺�˲������ɏ�ԭ��\x1b[37m\nݔ�� exit �Է������x�Ρ�\n>>> "
-RetryEditOrDeleteHint = 6, 0, 0, "\x1b[91m�e�`��Ոݔ�� delete��ݔ�� edit������ Enter������ݔ�� exit��\x1b[37m\s3"
+# EditOrDeleteHint 條目是編輯已有關卡之前顯示的界面。
+# RetryEditOrDeleteHint 條目會出現在編輯已有關卡選單，在使用者輸入不符合條件的時候出現，具體請參考原文。
+EditOrDeleteHint = 2, 0, 0, "目前選擇的關卡是第 {} 關。\n按下 Enter 鍵或者輸入 edit 以編輯關卡。\n\x1b[91m輸入 delete 以刪除關卡。注意：此操作不可復原！\x1b[37m\n輸入 exit 以返回主選單。\n>>> "
+RetryEditOrDeleteHint = 6, 0, 0, "\x1b[91m錯誤：請輸入 delete，輸入 edit，按下 Enter，或者輸入 exit。\x1b[37m\s3"
 
-# DeleteAcception �lĿ���ڳɹ��h�����P������F��
-# DeleteRejection �lĿ����֪ʹ���ߟo���h���P�������wՈ����ԭ�ġ�
-DeleteAcception = 2, 0, 0, "�фh���� {} �P��\s2"
-DeleteRejection = 2, 0, 0, "\x1b[91m�e�`����ֻ�܄h���P���б��е�����һ�P��\x1b[37m\s3"
+# DeleteAcception 條目會在成功刪除新關卡後出現。
+# DeleteRejection 條目會告知使用者無法刪除關卡，具體請參考原文。
+DeleteAcception = 2, 0, 0, "已刪除第 {} 關。\s2"
+DeleteRejection = 2, 0, 0, "\x1b[91m錯誤：您只能刪除關卡列表中的最後一關。\x1b[37m\s3"
 
-# EditHintForEdit �lĿ����֪ʹ��������M���P����݋�����wՈ����ԭ�ġ�
-EditHintForEdit = 2, 0, 0, "Ŀǰ�x����P���ǵ� {} �P��\n��ʽ�����_��һ�����־�݋��ҕ����\x1b[93m�^�m����ǰ��Ո�P�]���־�݋��ҕ����\x1b[37m\n���ҽ��h��ʹ�õȌ����w�M�о�݋��\s3"
+# EditHintForEdit 條目會告知使用者如何進行關卡編輯，具體請參考原文。
+EditHintForEdit = 2, 0, 0, "目前選擇的關卡是第 {} 關。\n程式即將開啟一個文字編輯器視窗。\x1b[93m繼續操作前，請關閉文字編輯器視窗。\x1b[37m\n強烈建議您使用等寬字體進行編輯。\s3"
 
-# ����݋�P�������P�ѾֽY����
+# 「編輯關卡」相關佈局結束。
 
-# �����ǡ������Z�Ժ����}�����P�Ѿ֡�
+# 以下是「更改語言和主題」相關佈局。
 
-# LanguageOrThemeMenu �lĿ���x����Q�Z�Ժ����}���x�Ρ�
-# RetryMenuForLanguageOrTheme �lĿ�����F���x���x�Σ���ʹ����ݔ�벻���ϗl���ĕr����F�����wՈ����ԭ�ġ�
-# LanguageNotAvailable �lĿ��ݔ����Z�Բ����õĕr����F��
-# ThemeNotAvailable �lĿ��ݔ������}�����õĕr����F��
-LanguageOrThemeMenu = 2, 0, 0, "ݔ�� 1 ���Q�Z�ԡ�\nݔ�� 2 ���Q���}��\nݔ�� exit �Է������x�Ρ�\n>>> "
-RetryMenuForLanguageOrTheme = 6, 0, 1, "\x1b[91m�e�`��Ոݔ��� {} �� {} �ȵ�һ������������ݔ�� exit��\x1b[37m\s3"
-LanguageNotAvailable = 2, 0, 0, "\x1b[91m�e�`����ݔ����Z�Բ����á�\x1b[37m\s3"
-ThemeNotAvailable = 2, 0, 0, "\x1b[91m�e�`����ݔ������}�����á�Ո�z���С����ȫ������Ԫ�ȡ�\x1b[37m\s3"
+# LanguageOrThemeMenu 條目是選擇更換語言和主題的選單。
+# RetryMenuForLanguageOrTheme 條目會出現在選擇選單，在使用者輸入不符合條件的時候出現，具體請參考原文。
+# LanguageNotAvailable 條目在輸入的語言不可用的時候出現。
+# ThemeNotAvailable 條目在輸入的主題不可用的時候出現。
+LanguageOrThemeMenu = 2, 0, 0, "輸入 1 更換語言。\n輸入 2 更換主題。\n輸入 exit 以返回主選單。\n>>> "
+RetryMenuForLanguageOrTheme = 6, 0, 1, "\x1b[91m錯誤：請輸入從 {} 到 {} 內的一個整數，或者輸入 exit。\x1b[37m\s3"
+LanguageNotAvailable = 2, 0, 0, "\x1b[91m錯誤：您輸入的語言不可用。\x1b[37m\s3"
+ThemeNotAvailable = 2, 0, 0, "\x1b[91m錯誤：您輸入的主題不可用。請檢查大小寫和全半形字元等。\x1b[37m\s3"
 
-# �������Z�Ժ����}�����P�ѾֽY����
+# 「更改語言和主題」相關佈局結束。
 
-# �����ǡ��˳��[�����P�Ѿ֡�
+# 以下是「退出遊戲」相關佈局。
 
-# Exit �lĿ�ǳ�ʽ�˳�ǰ�@ʾ������һ���lĿ��
-Exit = 6, 0, 0, "���x�[�� ConsoleMaze��\s3"
+# Exit 條目是程式退出前顯示的最後一個條目。
+Exit = 6, 0, 0, "感謝遊玩 ConsoleMaze！\s3"
 
-# ���˳��[�����P�ѾֽY����
+# 「退出遊戲」相關佈局結束。

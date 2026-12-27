@@ -1,8 +1,10 @@
-﻿// GameLogic.cpp - Main Logic.
+// GameLogic.cpp - Main Logic.
 // Written by Xiaoxuan4096.
 
 // This program is distributed under MIT License.
 // See LICENSE.txt for details.
+
+#include <Windows.h>
 
 #include "MyBuffer.h"
 #include "MyFile.h"
@@ -53,6 +55,8 @@ namespace Xiaoxuan4096 {
 
 		// Init.
 		readLayout(readCurrentLanguage(genericFileRW), readCurrentTheme(readCurrentLanguage(genericFileRW), genericFileRW), layout, genericFileRW);
+		SetConsoleOutputCP(CP_UTF8);
+		SetConsoleCP(CP_UTF8);
 
 		// Game Logic.
 		while (!exit)
