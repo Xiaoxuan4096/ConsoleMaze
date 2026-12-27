@@ -73,7 +73,7 @@ namespace Xiaoxuan4096 {
 	};
 
 	static void generateFullMaze(MyMatrix2D& maze, size_t rows, size_t cols) {
-		std::string emptyStr('#', cols);
+		std::string emptyStr(cols, '#');
 		for (size_t i = 0; i < rows; i++)
 			maze.addRow(emptyStr);
 		return;
@@ -93,7 +93,7 @@ namespace Xiaoxuan4096 {
 		}
 	}
 	static size_t generateRandomSize_t(size_t min, size_t max) {
-		static std::mt19937 gen(std::random_device{}());
+		static std::random_device gen;
 		std::uniform_int_distribution<size_t> dist(min, max);
 		return dist(gen);
 	}
@@ -101,7 +101,7 @@ namespace Xiaoxuan4096 {
 	static void reproduceWorm(std::vector<Worm>& wormlist, MyMatrix2D& maze) {
 		std::vector<Worm> newWormlist;
 		for (const Worm& worm : wormlist) {
-			if (!worm.living || generateRandomSize_t(0, 100) > 5)
+			if (!worm.living || generateRandomSize_t(1, 100) > 17) // 17% probablity to reproduce.
 				continue;
 			Worm tmpWorm;
 			tmpWorm.currentRow = worm.currentRow;
@@ -114,14 +114,22 @@ namespace Xiaoxuan4096 {
 			wormlist.push_back(worm);
 		return;
 	}
+	static void clearDeadWorm(std::vector<Worm>& wormlist) {
+		std::vector<Worm> result;
+		for (const Worm& worm : wormlist)
+			if (worm.living)
+				result.push_back(worm);
+		wormlist = result;
+		return;
+	}
 
 	MyMatrix2D generateRandomMaze(size_t rows, size_t cols) {
-		static std::mt19937 gen(std::random_device{}());
+		static std::random_device gen;
 		std::uniform_int_distribution<size_t> rowdist(0, rows != 0 ? rows - 1 : 0), coldist(0, cols != 0 ? cols - 1 : 0);
 		size_t startRow = rowdist(gen), startCol = coldist(gen);
 		MyMatrix2D maze;
 		std::vector<Worm> wormlist;
-		bool terminate = false, anyAlive;
+		bool terminate = false;
 		Worm tmpWorm;
 
 		generateFullMaze(maze, rows, cols);
@@ -133,30 +141,25 @@ namespace Xiaoxuan4096 {
 		while (arriveBorder(tmpWorm, rows, cols));
 		wormlist.push_back(tmpWorm);
 
-		while (!terminate) {
-			anyAlive = false;
+		while (!terminate && !wormlist.empty()) {
 			for (Worm& x : wormlist) {
-				if (!x.living)
-					continue;
-				anyAlive = true;
 				if (arriveBorder(x, rows, cols) && (x.currentRow != startRow || x.currentCol != startCol)) {
 					terminate = true;
 					maze[x.currentRow][x.currentCol] = 'E';
 					x.die();
 					break;
 				}
-				size_t random = generateRandomSize_t(0, 100);
-				if (random < 5)
+				size_t random = generateRandomSize_t(1, 100);
+				if (random < 5) // 5% probability to die.
 					x.die();
-				else if (random < 50)
+				else if (random < 30) // 45% probability to change direction.
 					x.changeDirection(maze);
 				else
 					x.dig(maze);
 			}
-			if (!anyAlive)
-				break;
 			if (!terminate)
 				reproduceWorm(wormlist, maze);
+			clearDeadWorm(wormlist);
 		}
 
 		return maze;
